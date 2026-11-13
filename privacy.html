@@ -149,15 +149,16 @@
       </section>
 
       <section class="gl">
-        <h2>2. On-Device Progress Storage &amp; Optional Cloud Synchronization</h2>
+        <h2>2. Account Sign-In, On-Device Storage &amp; Data Transmission</h2>
         <div class="callout">
-          <b>Summary:</b> Gameplay state, cards, stars, and achievements are stored <b>first on your local device</b>. Cloud synchronization is entirely optional and never blocks gameplay.
+          <b>Summary:</b> The Home celestial canvas, Scientific view, and Myth &amp; Culture story archives are accessible anonymously without transmitting user data. Cloud-synced Journeys trail progression and the Celestial Audiobook require an email sign-in.
         </div>
         <ul>
-          <li><b>Local-First Storage:</b> By default, all constellation trail progression, earned stars, unlocked collectible cards, daily streak, lives, and audio playback settings are persisted directly in standard browser <code>localStorage</code> under the key <code>cosmic_save_v2</code>. No account or network connection is required to play offline.</li>
-          <li><b>Optional Cloud Sync (Supabase):</b> When configured with a backend, stargazers may optionally sign in using email magic links or OAuth providers (Google, GitHub) to mirror progress across multiple devices. Cloud data is protected by Row Level Security (RLS) in PostgreSQL, ensuring only your authenticated account can read or write your progress row.</li>
-          <li><b>Progress Merging:</b> When signing in on multiple devices, progress merges safely (maximum for counters, union for unlocked cards and completed quests) so no achievements are ever lost.</li>
-          <li><b>Data Control:</b> We never sell or track your gameplay. You can reset or erase your stored progress at any time by clicking <b>"Reset Saved Progress"</b> in the Mission Settings dialog or by clearing site cookies and storage in your browser preferences.</li>
+          <li><b>Home &amp; Lore View Anonymity:</b> The Home view (3D celestial globe and 2D polar planisphere), Scientific view, and Myth &amp; Culture archives require no account or credentials. Zero personal data or identifiers leave your device while exploring these archives.</li>
+          <li><b>Protected Sections &amp; Email Sign-In:</b> To sync multi-device progress on the Journeys quest trail and access the illuminated Audiobook, stargazers can sign in with an email address via the Stargazer authentication modal.</li>
+          <li><b>Data Transmitted Off-Device (Supabase Backend):</b> When you sign up or log in, your email address and password credentials are transmitted over encrypted HTTPS to our configured Supabase authentication endpoint (<code>https://bhqblmcuopynalhmingo.supabase.co</code>). Once authenticated, your gameplay progress (XP, stars, unlocked constellation cards, completed quest IDs) is synchronized to the PostgreSQL <code>public.user_progress</code> table under Row Level Security (RLS) policies ensuring only your authenticated user ID can access your records.</li>
+          <li><b>On-Device Storage:</b> Session tokens and local progress mirrors are persisted in standard browser <code>localStorage</code> under keys <code>cosmos_active_session</code> and <code>cosmic_save_v2</code>.</li>
+          <li><b>Data Control:</b> We never sell or track your activity. You can clear stored session tokens and local progress at any time by clearing your browser cache and site storage or by signing out from the navigation bar.</li>
         </ul>
       </section>
 

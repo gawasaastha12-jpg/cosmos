@@ -1,0 +1,1262 @@
+[
+  {
+    "path": ".gitignore",
+    "lines": 15,
+    "binary": false,
+    "size": 248
+  },
+  {
+    "path": "404.html",
+    "lines": 130,
+    "binary": false,
+    "size": 3287
+  },
+  {
+    "path": "about.html",
+    "lines": 196,
+    "binary": false,
+    "size": 9931
+  },
+  {
+    "path": "assets/fonts/font_1.woff2",
+    "lines": 0,
+    "binary": true,
+    "size": 6712
+  },
+  {
+    "path": "assets/fonts/font_10.woff2",
+    "lines": 0,
+    "binary": true,
+    "size": 18940
+  },
+  {
+    "path": "assets/fonts/font_11.woff2",
+    "lines": 0,
+    "binary": true,
+    "size": 11220
+  },
+  {
+    "path": "assets/fonts/font_12.woff2",
+    "lines": 0,
+    "binary": true,
+    "size": 37640
+  },
+  {
+    "path": "assets/fonts/font_13.woff2",
+    "lines": 0,
+    "binary": true,
+    "size": 23416
+  },
+  {
+    "path": "assets/fonts/font_2.woff2",
+    "lines": 0,
+    "binary": true,
+    "size": 23924
+  },
+  {
+    "path": "assets/fonts/font_3.woff2",
+    "lines": 0,
+    "binary": true,
+    "size": 14828
+  },
+  {
+    "path": "assets/fonts/font_4.woff2",
+    "lines": 0,
+    "binary": true,
+    "size": 33736
+  },
+  {
+    "path": "assets/fonts/font_5.woff2",
+    "lines": 0,
+    "binary": true,
+    "size": 6896
+  },
+  {
+    "path": "assets/fonts/font_6.woff2",
+    "lines": 0,
+    "binary": true,
+    "size": 22288
+  },
+  {
+    "path": "assets/fonts/font_7.woff2",
+    "lines": 0,
+    "binary": true,
+    "size": 20388
+  },
+  {
+    "path": "assets/fonts/font_8.woff2",
+    "lines": 0,
+    "binary": true,
+    "size": 12704
+  },
+  {
+    "path": "assets/fonts/font_9.woff2",
+    "lines": 0,
+    "binary": true,
+    "size": 21168
+  },
+  {
+    "path": "assets/fonts/fonts.css",
+    "lines": 217,
+    "binary": false,
+    "size": 8268
+  },
+  {
+    "path": "assets/og-image.jpg",
+    "lines": 0,
+    "binary": true,
+    "size": 216873
+  },
+  {
+    "path": "audio.html",
+    "lines": 2146,
+    "binary": false,
+    "size": 89007
+  },
+  {
+    "path": "audio/manifest.json",
+    "lines": 1538,
+    "binary": false,
+    "size": 56608
+  },
+  {
+    "path": "data/audio-stories.json",
+    "lines": 8514,
+    "binary": false,
+    "size": 463814
+  },
+  {
+    "path": "data/audio-stories.public.json",
+    "lines": 7982,
+    "binary": false,
+    "size": 434699
+  },
+  {
+    "path": "data/citation-audit.csv",
+    "lines": 167,
+    "binary": false,
+    "size": 25154
+  },
+  {
+    "path": "data/config.json",
+    "lines": 4,
+    "binary": false,
+    "size": 50
+  },
+  {
+    "path": "data/myth.json",
+    "lines": 3235,
+    "binary": false,
+    "size": 173467
+  },
+  {
+    "path": "data/myth.public.json",
+    "lines": 2144,
+    "binary": false,
+    "size": 113207
+  },
+  {
+    "path": "data/policy.json",
+    "lines": 12,
+    "binary": false,
+    "size": 491
+  },
+  {
+    "path": "data/users.json",
+    "lines": 147,
+    "binary": false,
+    "size": 4654
+  },
+  {
+    "path": "dist/404.html",
+    "lines": 130,
+    "binary": false,
+    "size": 3287
+  },
+  {
+    "path": "dist/about.html",
+    "lines": 196,
+    "binary": false,
+    "size": 9931
+  },
+  {
+    "path": "dist/assets/fonts/font_1.woff2",
+    "lines": 0,
+    "binary": true,
+    "size": 6712
+  },
+  {
+    "path": "dist/assets/fonts/font_10.woff2",
+    "lines": 0,
+    "binary": true,
+    "size": 18940
+  },
+  {
+    "path": "dist/assets/fonts/font_11.woff2",
+    "lines": 0,
+    "binary": true,
+    "size": 11220
+  },
+  {
+    "path": "dist/assets/fonts/font_12.woff2",
+    "lines": 0,
+    "binary": true,
+    "size": 37640
+  },
+  {
+    "path": "dist/assets/fonts/font_13.woff2",
+    "lines": 0,
+    "binary": true,
+    "size": 23416
+  },
+  {
+    "path": "dist/assets/fonts/font_2.woff2",
+    "lines": 0,
+    "binary": true,
+    "size": 23924
+  },
+  {
+    "path": "dist/assets/fonts/font_3.woff2",
+    "lines": 0,
+    "binary": true,
+    "size": 14828
+  },
+  {
+    "path": "dist/assets/fonts/font_4.woff2",
+    "lines": 0,
+    "binary": true,
+    "size": 33736
+  },
+  {
+    "path": "dist/assets/fonts/font_5.woff2",
+    "lines": 0,
+    "binary": true,
+    "size": 6896
+  },
+  {
+    "path": "dist/assets/fonts/font_6.woff2",
+    "lines": 0,
+    "binary": true,
+    "size": 22288
+  },
+  {
+    "path": "dist/assets/fonts/font_7.woff2",
+    "lines": 0,
+    "binary": true,
+    "size": 20388
+  },
+  {
+    "path": "dist/assets/fonts/font_8.woff2",
+    "lines": 0,
+    "binary": true,
+    "size": 12704
+  },
+  {
+    "path": "dist/assets/fonts/font_9.woff2",
+    "lines": 0,
+    "binary": true,
+    "size": 21168
+  },
+  {
+    "path": "dist/assets/fonts/fonts.css",
+    "lines": 217,
+    "binary": false,
+    "size": 8364
+  },
+  {
+    "path": "dist/assets/og-image.jpg",
+    "lines": 0,
+    "binary": true,
+    "size": 216873
+  },
+  {
+    "path": "dist/audio.html",
+    "lines": 2146,
+    "binary": false,
+    "size": 89007
+  },
+  {
+    "path": "dist/audio/manifest.json",
+    "lines": 1538,
+    "binary": false,
+    "size": 56611
+  },
+  {
+    "path": "dist/data/audio-stories.json",
+    "lines": 7982,
+    "binary": false,
+    "size": 434699
+  },
+  {
+    "path": "dist/data/audio-stories.public.json",
+    "lines": 7982,
+    "binary": false,
+    "size": 434699
+  },
+  {
+    "path": "dist/data/config.json",
+    "lines": 3,
+    "binary": false,
+    "size": 49
+  },
+  {
+    "path": "dist/data/myth.public.json",
+    "lines": 2144,
+    "binary": false,
+    "size": 113207
+  },
+  {
+    "path": "dist/data/policy.json",
+    "lines": 12,
+    "binary": false,
+    "size": 491
+  },
+  {
+    "path": "dist/index.html",
+    "lines": 5185,
+    "binary": false,
+    "size": 310203
+  },
+  {
+    "path": "dist/js/astro.js",
+    "lines": 46,
+    "binary": false,
+    "size": 2556
+  },
+  {
+    "path": "dist/js/cloud-sync.js",
+    "lines": 436,
+    "binary": false,
+    "size": 14422
+  },
+  {
+    "path": "dist/LICENSES.md",
+    "lines": 147,
+    "binary": false,
+    "size": 6244
+  },
+  {
+    "path": "dist/privacy.html",
+    "lines": 181,
+    "binary": false,
+    "size": 9207
+  },
+  {
+    "path": "dist/robots.txt",
+    "lines": 5,
+    "binary": false,
+    "size": 76
+  },
+  {
+    "path": "dist/sitemap.xml",
+    "lines": 28,
+    "binary": false,
+    "size": 796
+  },
+  {
+    "path": "dist/vendor/supabase.js",
+    "lines": 30,
+    "binary": false,
+    "size": 228660
+  },
+  {
+    "path": "dist/vendor/three.min.js",
+    "lines": 7,
+    "binary": false,
+    "size": 603445
+  },
+  {
+    "path": "docs/audio-test-matrix.md",
+    "lines": 112,
+    "binary": false,
+    "size": 10510
+  },
+  {
+    "path": "index.html",
+    "lines": 5156,
+    "binary": false,
+    "size": 354995
+  },
+  {
+    "path": "js/astro.js",
+    "lines": 46,
+    "binary": false,
+    "size": 2556
+  },
+  {
+    "path": "js/cloud-sync.js",
+    "lines": 436,
+    "binary": false,
+    "size": 14422
+  },
+  {
+    "path": "LICENSES.md",
+    "lines": 147,
+    "binary": false,
+    "size": 6244
+  },
+  {
+    "path": "lighthouse_after.json",
+    "lines": 4693,
+    "binary": false,
+    "size": 251479
+  },
+  {
+    "path": "lighthouse_dist.json",
+    "lines": 4688,
+    "binary": false,
+    "size": 249594
+  },
+  {
+    "path": "lighthouse_final.json",
+    "lines": 4717,
+    "binary": false,
+    "size": 226930
+  },
+  {
+    "path": "login.html",
+    "lines": 991,
+    "binary": false,
+    "size": 34659
+  },
+  {
+    "path": "package.json",
+    "lines": 12,
+    "binary": false,
+    "size": 333
+  },
+  {
+    "path": "privacy.html",
+    "lines": 181,
+    "binary": false,
+    "size": 9207
+  },
+  {
+    "path": "README.md",
+    "lines": 74,
+    "binary": false,
+    "size": 3121
+  },
+  {
+    "path": "robots.txt",
+    "lines": 5,
+    "binary": false,
+    "size": 76
+  },
+  {
+    "path": "scratch/all_hits.json",
+    "lines": 14,
+    "binary": false,
+    "size": 335
+  },
+  {
+    "path": "scratch/apply_auth_guards.py",
+    "lines": 329,
+    "binary": false,
+    "size": 14401
+  },
+  {
+    "path": "scratch/check_url.py",
+    "lines": 49,
+    "binary": false,
+    "size": 2178
+  },
+  {
+    "path": "scratch/count_lines.js",
+    "lines": 44,
+    "binary": false,
+    "size": 1364
+  },
+  {
+    "path": "scratch/count_stars.js",
+    "lines": 29,
+    "binary": false,
+    "size": 944
+  },
+  {
+    "path": "scratch/dist_01_home.png",
+    "lines": 0,
+    "binary": true,
+    "size": 150567
+  },
+  {
+    "path": "scratch/dist_02_myth.png",
+    "lines": 0,
+    "binary": true,
+    "size": 137721
+  },
+  {
+    "path": "scratch/dist_03_journeys.png",
+    "lines": 0,
+    "binary": true,
+    "size": 125691
+  },
+  {
+    "path": "scratch/dist_04_sci.png",
+    "lines": 0,
+    "binary": true,
+    "size": 170109
+  },
+  {
+    "path": "scratch/dist_globe.png",
+    "lines": 0,
+    "binary": true,
+    "size": 242088
+  },
+  {
+    "path": "scratch/dist_home.png",
+    "lines": 0,
+    "binary": true,
+    "size": 150722
+  },
+  {
+    "path": "scratch/dist_journeys_modal.png",
+    "lines": 0,
+    "binary": true,
+    "size": 128851
+  },
+  {
+    "path": "scratch/dist_journeys_trail.png",
+    "lines": 0,
+    "binary": true,
+    "size": 137803
+  },
+  {
+    "path": "scratch/dist_myth.png",
+    "lines": 0,
+    "binary": true,
+    "size": 284516
+  },
+  {
+    "path": "scratch/dist_sci.png",
+    "lines": 0,
+    "binary": true,
+    "size": 179755
+  },
+  {
+    "path": "scratch/find_all_chapters.js",
+    "lines": 7,
+    "binary": false,
+    "size": 229
+  },
+  {
+    "path": "scratch/find_chapters.js",
+    "lines": 7,
+    "binary": false,
+    "size": 245
+  },
+  {
+    "path": "scratch/find_exact_hits.js",
+    "lines": 78,
+    "binary": false,
+    "size": 2132
+  },
+  {
+    "path": "scratch/find_hero.js",
+    "lines": 10,
+    "binary": false,
+    "size": 281
+  },
+  {
+    "path": "scratch/find_st_lines.js",
+    "lines": 9,
+    "binary": false,
+    "size": 319
+  },
+  {
+    "path": "scratch/home_initial_view.png",
+    "lines": 0,
+    "binary": true,
+    "size": 149553
+  },
+  {
+    "path": "scratch/index_audio_theater.png",
+    "lines": 0,
+    "binary": true,
+    "size": 71544
+  },
+  {
+    "path": "scratch/inspect_audio_stories.js",
+    "lines": 30,
+    "binary": false,
+    "size": 1105
+  },
+  {
+    "path": "scratch/inspect_cards.js",
+    "lines": 17,
+    "binary": false,
+    "size": 537
+  },
+  {
+    "path": "scratch/inspect_chap_nodes.js",
+    "lines": 16,
+    "binary": false,
+    "size": 552
+  },
+  {
+    "path": "scratch/inspect_con.js",
+    "lines": 21,
+    "binary": false,
+    "size": 745
+  },
+  {
+    "path": "scratch/inspect_globe.py",
+    "lines": 27,
+    "binary": false,
+    "size": 1090
+  },
+  {
+    "path": "scratch/inspect_home_canvas.py",
+    "lines": 71,
+    "binary": false,
+    "size": 3371
+  },
+  {
+    "path": "scratch/inspect_index_data.js",
+    "lines": 65,
+    "binary": false,
+    "size": 1938
+  },
+  {
+    "path": "scratch/inspect_journeys_data.js",
+    "lines": 48,
+    "binary": false,
+    "size": 1550
+  },
+  {
+    "path": "scratch/inspect_myth_full.js",
+    "lines": 18,
+    "binary": false,
+    "size": 508
+  },
+  {
+    "path": "scratch/inspect_myth_pub.js",
+    "lines": 14,
+    "binary": false,
+    "size": 455
+  },
+  {
+    "path": "scratch/inspect_myth.py",
+    "lines": 25,
+    "binary": false,
+    "size": 839
+  },
+  {
+    "path": "scratch/inspect_pl.js",
+    "lines": 8,
+    "binary": false,
+    "size": 182
+  },
+  {
+    "path": "scratch/inspect_scroll.py",
+    "lines": 28,
+    "binary": false,
+    "size": 1177
+  },
+  {
+    "path": "scratch/inspect_stars.js",
+    "lines": 27,
+    "binary": false,
+    "size": 1127
+  },
+  {
+    "path": "scratch/journeys_audio_and_games.png",
+    "lines": 0,
+    "binary": true,
+    "size": 130759
+  },
+  {
+    "path": "scratch/journeys_field_missions.png",
+    "lines": 0,
+    "binary": true,
+    "size": 115964
+  },
+  {
+    "path": "scratch/journeys_games.png",
+    "lines": 0,
+    "binary": true,
+    "size": 116527
+  },
+  {
+    "path": "scratch/journeys_mini_games.png",
+    "lines": 0,
+    "binary": true,
+    "size": 116295
+  },
+  {
+    "path": "scratch/journeys_missions.png",
+    "lines": 0,
+    "binary": true,
+    "size": 120315
+  },
+  {
+    "path": "scratch/journeys_scrolled_games.png",
+    "lines": 0,
+    "binary": true,
+    "size": 67802
+  },
+  {
+    "path": "scratch/journeys_scrolled_missions.png",
+    "lines": 0,
+    "binary": true,
+    "size": 66304
+  },
+  {
+    "path": "scratch/journeys_unlocked.png",
+    "lines": 0,
+    "binary": true,
+    "size": 110062
+  },
+  {
+    "path": "scratch/lh_1.json",
+    "lines": 4659,
+    "binary": false,
+    "size": 369431
+  },
+  {
+    "path": "scratch/lh_2.json",
+    "lines": 4618,
+    "binary": false,
+    "size": 317130
+  },
+  {
+    "path": "scratch/lh_3.json",
+    "lines": 4656,
+    "binary": false,
+    "size": 362792
+  },
+  {
+    "path": "scratch/lh_4.json",
+    "lines": 4708,
+    "binary": false,
+    "size": 385099
+  },
+  {
+    "path": "scratch/lh_5.json",
+    "lines": 4746,
+    "binary": false,
+    "size": 356918
+  },
+  {
+    "path": "scratch/lh_clean.json",
+    "lines": 4806,
+    "binary": false,
+    "size": 359812
+  },
+  {
+    "path": "scratch/lh_summary.json",
+    "lines": 61,
+    "binary": false,
+    "size": 1517
+  },
+  {
+    "path": "scratch/lh_test.json",
+    "lines": 4806,
+    "binary": false,
+    "size": 216211
+  },
+  {
+    "path": "scratch/lh_test10.json",
+    "lines": 4567,
+    "binary": false,
+    "size": 331000
+  },
+  {
+    "path": "scratch/lh_test11.json",
+    "lines": 4603,
+    "binary": false,
+    "size": 329151
+  },
+  {
+    "path": "scratch/lh_test2.json",
+    "lines": 4725,
+    "binary": false,
+    "size": 347613
+  },
+  {
+    "path": "scratch/lh_test3.json",
+    "lines": 4635,
+    "binary": false,
+    "size": 330834
+  },
+  {
+    "path": "scratch/lh_test4.json",
+    "lines": 4913,
+    "binary": false,
+    "size": 362685
+  },
+  {
+    "path": "scratch/lh_test5.json",
+    "lines": 4694,
+    "binary": false,
+    "size": 366002
+  },
+  {
+    "path": "scratch/lh_test6.json",
+    "lines": 4634,
+    "binary": false,
+    "size": 362262
+  },
+  {
+    "path": "scratch/lh_test7.json",
+    "lines": 4790,
+    "binary": false,
+    "size": 368172
+  },
+  {
+    "path": "scratch/lh_test8.json",
+    "lines": 4670,
+    "binary": false,
+    "size": 365034
+  },
+  {
+    "path": "scratch/lh_test9.json",
+    "lines": 4686,
+    "binary": false,
+    "size": 333181
+  },
+  {
+    "path": "scratch/lines_report.json",
+    "lines": 1257,
+    "binary": false,
+    "size": 46160
+  },
+  {
+    "path": "scratch/myth_full.png",
+    "lines": 0,
+    "binary": true,
+    "size": 174432
+  },
+  {
+    "path": "scratch/parse_audit.js",
+    "lines": 52,
+    "binary": false,
+    "size": 1396
+  },
+  {
+    "path": "scratch/play_full.png",
+    "lines": 0,
+    "binary": true,
+    "size": 130004
+  },
+  {
+    "path": "scratch/print_st_lines.js",
+    "lines": 4,
+    "binary": false,
+    "size": 141
+  },
+  {
+    "path": "scratch/root_01_home.png",
+    "lines": 0,
+    "binary": true,
+    "size": 159568
+  },
+  {
+    "path": "scratch/root_02_myth.png",
+    "lines": 0,
+    "binary": true,
+    "size": 141351
+  },
+  {
+    "path": "scratch/root_03_journeys.png",
+    "lines": 0,
+    "binary": true,
+    "size": 125691
+  },
+  {
+    "path": "scratch/root_04_sci.png",
+    "lines": 0,
+    "binary": true,
+    "size": 170151
+  },
+  {
+    "path": "scratch/root_globe.png",
+    "lines": 0,
+    "binary": true,
+    "size": 206845
+  },
+  {
+    "path": "scratch/root_home.png",
+    "lines": 0,
+    "binary": true,
+    "size": 150565
+  },
+  {
+    "path": "scratch/root_journeys_modal.png",
+    "lines": 0,
+    "binary": true,
+    "size": 126540
+  },
+  {
+    "path": "scratch/root_journeys_trail.png",
+    "lines": 0,
+    "binary": true,
+    "size": 137474
+  },
+  {
+    "path": "scratch/root_myth.png",
+    "lines": 0,
+    "binary": true,
+    "size": 285023
+  },
+  {
+    "path": "scratch/root_sci.png",
+    "lines": 0,
+    "binary": true,
+    "size": 179701
+  },
+  {
+    "path": "scratch/run_lighthouse_5x.js",
+    "lines": 86,
+    "binary": false,
+    "size": 3678
+  },
+  {
+    "path": "scratch/screenshots/01_globe_home.png",
+    "lines": 0,
+    "binary": true,
+    "size": 42656
+  },
+  {
+    "path": "scratch/screenshots/02_sci_view.png",
+    "lines": 0,
+    "binary": true,
+    "size": 71601
+  },
+  {
+    "path": "scratch/screenshots/03_myth_view.png",
+    "lines": 0,
+    "binary": true,
+    "size": 88623
+  },
+  {
+    "path": "scratch/screenshots/04_play_view.png",
+    "lines": 0,
+    "binary": true,
+    "size": 110085
+  },
+  {
+    "path": "scratch/scroll_1200.png",
+    "lines": 0,
+    "binary": true,
+    "size": 166999
+  },
+  {
+    "path": "scratch/scroll_2200.png",
+    "lines": 0,
+    "binary": true,
+    "size": 77929
+  },
+  {
+    "path": "scratch/stage_globe.png",
+    "lines": 0,
+    "binary": true,
+    "size": 72081
+  },
+  {
+    "path": "scratch/stage_planisphere.png",
+    "lines": 0,
+    "binary": true,
+    "size": 445134
+  },
+  {
+    "path": "scratch/storybook_kannada.png",
+    "lines": 0,
+    "binary": true,
+    "size": 522787
+  },
+  {
+    "path": "scratch/storybook_malayalam.png",
+    "lines": 0,
+    "binary": true,
+    "size": 458043
+  },
+  {
+    "path": "scratch/summarize_lines.js",
+    "lines": 22,
+    "binary": false,
+    "size": 779
+  },
+  {
+    "path": "scratch/sweep_terms.js",
+    "lines": 45,
+    "binary": false,
+    "size": 1414
+  },
+  {
+    "path": "scratch/test_diagnostics.py",
+    "lines": 171,
+    "binary": false,
+    "size": 8620
+  },
+  {
+    "path": "scratch/test_dist_browser.js",
+    "lines": 45,
+    "binary": false,
+    "size": 1478
+  },
+  {
+    "path": "scratch/test_dist.py",
+    "lines": 45,
+    "binary": false,
+    "size": 2090
+  },
+  {
+    "path": "scratch/test_globe_centered.png",
+    "lines": 0,
+    "binary": true,
+    "size": 253037
+  },
+  {
+    "path": "scratch/test_globe_scrolled.png",
+    "lines": 0,
+    "binary": true,
+    "size": 160514
+  },
+  {
+    "path": "scratch/test_globe.py",
+    "lines": 23,
+    "binary": false,
+    "size": 786
+  },
+  {
+    "path": "scratch/test_index_audio.py",
+    "lines": 49,
+    "binary": false,
+    "size": 2125
+  },
+  {
+    "path": "scratch/test_journey_audio.py",
+    "lines": 22,
+    "binary": false,
+    "size": 760
+  },
+  {
+    "path": "scratch/test_journey_click.py",
+    "lines": 13,
+    "binary": false,
+    "size": 462
+  },
+  {
+    "path": "scratch/test_journey_scroll.py",
+    "lines": 23,
+    "binary": false,
+    "size": 807
+  },
+  {
+    "path": "scratch/test_storybook_audio.py",
+    "lines": 123,
+    "binary": false,
+    "size": 5389
+  },
+  {
+    "path": "scratch/test_verify_clean_middle.py",
+    "lines": 16,
+    "binary": false,
+    "size": 544
+  },
+  {
+    "path": "scratch/test_views.py",
+    "lines": 52,
+    "binary": false,
+    "size": 2034
+  },
+  {
+    "path": "scratch/update_index.js",
+    "lines": 334,
+    "binary": false,
+    "size": 11956
+  },
+  {
+    "path": "scratch/update_login.js",
+    "lines": 119,
+    "binary": false,
+    "size": 5922
+  },
+  {
+    "path": "scratch/verified_compare_modal.png",
+    "lines": 0,
+    "binary": true,
+    "size": 192616
+  },
+  {
+    "path": "scratch/verified_cosmic_particles.png",
+    "lines": 0,
+    "binary": true,
+    "size": 184355
+  },
+  {
+    "path": "scratch/verified_no_black_line.png",
+    "lines": 0,
+    "binary": true,
+    "size": 467855
+  },
+  {
+    "path": "scratch/verify_all.py",
+    "lines": 59,
+    "binary": false,
+    "size": 2398
+  },
+  {
+    "path": "scripts/add-kannada-malayalam.js",
+    "lines": 637,
+    "binary": false,
+    "size": 70330
+  },
+  {
+    "path": "scripts/analyze-brief10.js",
+    "lines": 55,
+    "binary": false,
+    "size": 2055
+  },
+  {
+    "path": "scripts/api.js",
+    "lines": 236,
+    "binary": false,
+    "size": 8282
+  },
+  {
+    "path": "scripts/audio-storybook.js",
+    "lines": 912,
+    "binary": false,
+    "size": 36071
+  },
+  {
+    "path": "scripts/build-public.js",
+    "lines": 613,
+    "binary": false,
+    "size": 31700
+  },
+  {
+    "path": "scripts/check-ci.js",
+    "lines": 21,
+    "binary": false,
+    "size": 857
+  },
+  {
+    "path": "scripts/check-links.js",
+    "lines": 187,
+    "binary": false,
+    "size": 6281
+  },
+  {
+    "path": "scripts/generate-audio.js",
+    "lines": 198,
+    "binary": false,
+    "size": 6752
+  },
+  {
+    "path": "scripts/generate-fallbacks.js",
+    "lines": 84,
+    "binary": false,
+    "size": 3272
+  },
+  {
+    "path": "scripts/launch-audit.js",
+    "lines": 79,
+    "binary": false,
+    "size": 3085
+  },
+  {
+    "path": "scripts/rebuild-audio-storybook.js",
+    "lines": 45,
+    "binary": false,
+    "size": 1843
+  },
+  {
+    "path": "scripts/remove-spine.js",
+    "lines": 49,
+    "binary": false,
+    "size": 1654
+  },
+  {
+    "path": "scripts/serve.js",
+    "lines": 55,
+    "binary": false,
+    "size": 1578
+  },
+  {
+    "path": "scripts/sweep-excluded.js",
+    "lines": 45,
+    "binary": false,
+    "size": 1419
+  },
+  {
+    "path": "scripts/test-astro.js",
+    "lines": 39,
+    "binary": false,
+    "size": 1301
+  },
+  {
+    "path": "scripts/test-audit-negative.js",
+    "lines": 74,
+    "binary": false,
+    "size": 2993
+  },
+  {
+    "path": "scripts/test-auth-flow.js",
+    "lines": 406,
+    "binary": false,
+    "size": 13531
+  },
+  {
+    "path": "scripts/test-cloud-sync.js",
+    "lines": 73,
+    "binary": false,
+    "size": 1901
+  },
+  {
+    "path": "scripts/test-supabase-rls.js",
+    "lines": 72,
+    "binary": false,
+    "size": 2703
+  },
+  {
+    "path": "scripts/update-index-audio.js",
+    "lines": 63,
+    "binary": false,
+    "size": 5871
+  },
+  {
+    "path": "scripts/update-telugu-and-science.js",
+    "lines": 1019,
+    "binary": false,
+    "size": 108367
+  },
+  {
+    "path": "scripts/validate-content.js",
+    "lines": 76,
+    "binary": false,
+    "size": 2419
+  },
+  {
+    "path": "sitemap.xml",
+    "lines": 28,
+    "binary": false,
+    "size": 796
+  },
+  {
+    "path": "supabase/migrations/001_user_progress.sql",
+    "lines": 37,
+    "binary": false,
+    "size": 1546
+  },
+  {
+    "path": "vendor/supabase.js",
+    "lines": 30,
+    "binary": false,
+    "size": 228660
+  },
+  {
+    "path": "vendor/three.min.js",
+    "lines": 7,
+    "binary": false,
+    "size": 603445
+  },
+  {
+    "path": "vercel.json",
+    "lines": 5,
+    "binary": false,
+    "size": 53
+  }
+]

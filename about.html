@@ -155,8 +155,9 @@
         <ul>
           <li><b>Local Sidereal Time (LST):</b> Derived from Greenwich Mean Sidereal Time (GMST) at Julian date $JD$, corrected by the user's local geographic longitude $\lambda$: <code>LST = (GMST + &lambda;) % 360&deg;</code>.</li>
           <li><b>Hour Angle &amp; Horizon Elevation:</b> Computed using spherical trigonometry: <code>sin(Alt) = sin(&phi;) &middot; sin(&delta;) + cos(&phi;) &middot; cos(&delta;) &middot; cos(HA)</code>, determining whether an asterism is currently above the local horizon tonight.</li>
-          <li><b>Planisphere Projection:</b> Stereographic polar projection mapping Right Ascension to radial polar angle and Declination to radial distance.</li>
-          <li><b>Keplerian Orbits:</b> Solved in real time with circular approximations and eccentricity scaling for Mercury through Neptune.</li>
+          <li><b>Planisphere Projection:</b> Equidistant polar azimuthal projection mapping Right Ascension to polar angle and Declination linearly to radial distance from the celestial pole.</li>
+          <li><b>Keplerian Orbits:</b> Solved in real time with circular approximations and concentric elliptical scaling for Mercury through Saturn.</li>
+          <li><b>Access Architecture:</b> Astrometric calculations run client-side in the browser. The Home celestial canvas, Scientific view, and Myth &amp; Culture story archives are accessible without an account, while cloud synchronization for Journeys quest progression and the Celestial Audiobook requires Stargazer email sign-in.</li>
         </ul>
       </section>
 
