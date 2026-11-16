@@ -293,6 +293,18 @@ function run() {
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
+  <url>
+    <loc>${SITE_URL}/article-rubin-lsst.html</loc>
+    <lastmod>2026-10-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>${SITE_URL}/article-euclid.html</loc>
+    <lastmod>2026-10-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>\n`;
   fs.writeFileSync(path.join(DIST_DIR, 'sitemap.xml'), sitemapXml, 'utf-8');
   fs.writeFileSync(path.join(ROOT_DIR, 'sitemap.xml'), sitemapXml, 'utf-8');
@@ -357,7 +369,9 @@ function run() {
     { file: 'about.html', path: 'about.html' },
     { file: 'privacy.html', path: 'privacy.html' },
     { file: '404.html', path: '404.html' },
-    { file: 'audio.html', path: 'audio.html' }
+    { file: 'audio.html', path: 'audio.html' },
+    { file: 'article-rubin-lsst.html', path: 'article-rubin-lsst.html' },
+    { file: 'article-euclid.html', path: 'article-euclid.html' }
   ];
 
   for (const item of staticHtmlFiles) {
